@@ -19,21 +19,19 @@ LivePill {
   readonly property bool isAgy: activeAgent === "agy" || activeAgent === "gemini"
 
   // Selectable live animations for Claude (cycle on each click):
-  // 1. laptop (Clawd coding at a laptop, neon syntax scrolling on screen)
-  // 2. crabwalk (Clawd walking sideways, arms and body swaying)
-  // 3. vibing (Clawd listening to music on blue headphones, notes flying)
-  // 4. celebrate (victorious Clawd jumping up, confetti falling)
-  // 5. coffee (thoughtful Clawd sipping a steaming coffee)
-  // 6. thinking (Clawd looking up, a thought bubble appearing)
-  // 7. hammering (Clawd building with a hammer in a yellow hard hat)
+  // 1. bell (Clawd in a Santa hat ringing a golden bell)
+  // 2. sleigh (Clawd in a blue beanie riding a reindeer sleigh)
+  // 3. snowman (Clawd building a snowman that melts away)
+  // 4. gift (Clawd lifting a wrapped gift box and smiling)
+  // 5. beanie-run (Clawd running in a blue winter beanie)
+  // 6. skating (Clawd ice skating in a blue winter beanie)
   readonly property var claudeAnims: [
-    "claude-laptop.gif",
-    "claude-crabwalk.gif",
-    "claude-vibing.gif",
-    "claude-celebrate.gif",
-    "claude-coffee.gif",
-    "claude-thinking.gif",
-    "claude-hammering.gif"
+    "claude-bell.gif",
+    "claude-sleigh.gif",
+    "claude-snowman.gif",
+    "claude-gift.gif",
+    "claude-beanie-run.gif",
+    "claude-skating.gif"
   ]
   property int currentAnimIdx: 0
 
